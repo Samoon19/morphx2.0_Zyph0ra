@@ -1,0 +1,174 @@
+/* Futuristic font */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+/* General body setup */
+body {
+  font-family: 'Orbitron', sans-serif;
+  background: #111; /* Dark background for contrast */
+  color: #fff; /* White text for readability */
+  margin: 10px; /* Set margin around the page to 10px */
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+/* Container for tabs */
+.tab-container {
+  display: flex;
+  justify-content: center;  /* Center the tabs horizontally */
+  align-items: center;      /* Center the tabs vertically (if needed) */
+  margin-top: 20px;
+  padding: 10px 20px;
+  width: 100%;
+}
+
+/* Tab menus */
+.tab-menu {
+  display: flex; /* Arrange tab options horizontally */
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  background: #222; /* Dark background for the tab container */
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.tab-menu li {
+  margin: 0;
+}
+
+.tab-menu li a {
+  text-decoration: none;
+  color: #00e6e6; /* Light cyan color for active tab */
+  font-weight: bold;
+  font-size: 16px;
+  padding: 12px 20px;
+  transition: all 0.3s ease;
+  display: block;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.tab-menu li a:hover {
+  background: #00e6e6;
+  color: #111;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.6);
+}
+
+.tab-menu li a.active {
+  background: #00e6e6; /* Active tab highlight */
+  color: #111;
+}
+
+/* Glassmorphism container */
+.card {
+  background: rgba(20, 20, 20, 0.7); /* Slightly darker glass effect */
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 255, 255, 0.15);
+  backdrop-filter: blur(15px); /* Increased blur for glass effect */
+  padding: 30px;
+  margin-top: 20px;
+  width: 80%;
+  max-width: 1200px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 10px 25px rgba(0, 255, 255, 0.3);
+}
+
+/* Buttons */
+button, .btn {
+  background: linear-gradient(90deg, #00ffff, #0077ff);
+  border: none;
+  padding: 12px 24px;
+  border-radius: 50px;
+  color: #fff;
+  font-weight: bold;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 16px;
+}
+
+button:hover, .btn:hover {
+  background: linear-gradient(90deg, #ff00ff, #0077ff);
+  box-shadow: 0 0 15px #00ffff;
+  transform: scale(1.05);
+}
+
+/* Inputs and textareas */
+input, textarea {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid #00e6e6;
+  border-radius: 8px;
+  padding: 12px;
+  width: 100%;
+  color: #fff;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #ff00ff;
+  box-shadow: 0 0 10px #ff00ff;
+}
+
+/* Status and Indicators */
+.status-container {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.status-box {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 255, 255, 0.1);
+  text-align: center;
+  width: 120px;
+}
+
+.status-box .status-label {
+  font-size: 14px;
+  color: #bbb;
+}
+
+.status-box .status-value {
+  font-size: 22px;
+  font-weight: bold;
+  color: #00e6e6;
+}
+
+.status-box.up {
+  background: rgba(0, 255, 0, 0.1);
+}
+
+.status-box.down {
+  background: rgba(255, 0, 0, 0.1);
+}
+
+.status-box.pending {
+  background: rgba(255, 255, 0, 0.1);
+}
+
+/* Voting Progress Bar */
+.progress-bar {
+  height: 10px;
+  background: #444;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 20px;
+}
+
+.progress-bar .progress {
+  height: 100%;
+  background: #00e6e6;
+  transition: width 0.5s ease;
+}
